@@ -1,4 +1,4 @@
-package com.redis.config;
+package com.redis.tests;
 
 import org.junit.jupiter.api.Test;
 import org.redisson.api.RBucket;

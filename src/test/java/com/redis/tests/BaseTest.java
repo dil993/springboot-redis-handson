@@ -1,5 +1,6 @@
-package com.redis.config;
+package com.redis.tests;
 
+import com.redis.config.RedissonConfig;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.TestInstance;
 import org.redisson.api.RedissonClient;
